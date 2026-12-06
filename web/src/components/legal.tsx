@@ -9,7 +9,6 @@ import { Footer } from "@/components/Footer";
 import { Logo } from "@/components/Wordmark";
 
 export const CONTACT_EMAIL = "3pandas@3pandalabs.com";
-export const CONTACT_PHONE = "+1 (332) 316-8453";
 export const LAST_UPDATED = "November 22, 2026";
 
 export type TocEntry = { id: string; title: string };

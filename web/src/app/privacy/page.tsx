@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { CONTACT_PHONE, H3, LegalPage, Mail, Section, UL } from "@/components/legal";
+import { H3, LegalPage, Mail, Section, UL } from "@/components/legal";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
@@ -193,7 +193,7 @@ export default function PrivacyPage() {
 
       <Section id="contact" title="11. Contact">
         <p>
-          3PandaLabs LLC, New Jersey, USA. Email <Mail /> or call {CONTACT_PHONE} for privacy questions and data requests. This policy is
+          3PandaLabs LLC, New Jersey, USA. Email <Mail /> for privacy questions and data requests. This policy is
           governed by the laws of the State of New Jersey, USA, without affecting any rights you have under the laws of the place where you
           live.
         </p>
